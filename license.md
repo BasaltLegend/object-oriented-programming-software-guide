@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/7LvmyD83ubenXuFBJ">
+  <a href="https://share.google/MNzY6BcvRfvjHs8MQ">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most OOP tutorials teach abstract shapes and animals. **This guide builds real s
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/7LvmyD83ubenXuFBJ">
+  <a href="https://share.google/MNzY6BcvRfvjHs8MQ">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Start the Guide" />
   </a>
 </div>
@@ -239,7 +239,7 @@ Yes — with clear trade-offs.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/7LvmyD83ubenXuFBJ">
+  <a href="https://share.google/MNzY6BcvRfvjHs8MQ">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
